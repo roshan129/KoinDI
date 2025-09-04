@@ -9,9 +9,7 @@ import kotlinx.coroutines.flow.flowOn
 class GetUserNameUseCase(
     private val authRepo: AuthRepo
 ) {
-
-
-    operator fun invoke() = flow<String> {
+    operator fun invoke() = flow {
         emit(authRepo.getUsername())
 
     }.catch {t ->
