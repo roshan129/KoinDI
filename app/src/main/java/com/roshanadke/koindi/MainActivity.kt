@@ -19,6 +19,7 @@ class MainActivity : ComponentActivity() {
         enableEdgeToEdge()
         setContent {
             KoinDITheme {
+
                 Scaffold(modifier = Modifier.fillMaxSize()) { innerPadding ->
 
                 }
